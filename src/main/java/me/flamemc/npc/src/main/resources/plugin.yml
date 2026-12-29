@@ -1,0 +1,15 @@
+name: FlameNPC
+version: 1.0.0
+main: me.flamemc.npc.FlameNPC
+api-version: '1.21'
+author: FlameMC
+
+commands:
+  fnpc:
+    description: FlameNPC management
+    usage: /fnpc
+    permission: flamenpc.admin
+
+permissions:
+  flamenpc.admin:
+    default: op
